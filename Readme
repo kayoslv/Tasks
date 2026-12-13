@@ -1,0 +1,6 @@
+#Tasks
+O Tasks é um site web desenvolvido para registrar tarefas do dia a dia e se organizar melhor, detalhes:
+- Permite criar, atualizar, visualizar, excluir e mudar status de alguma tarefa;
+- Permite anexar arquivos e pastas;
+- Permite importar json de backup e exportar json de backup;
+- Roda localmente na maquina do usuário(Offline).
